@@ -1,0 +1,29 @@
+@import './tokens.css';
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: var(--color-surface-background-grey);
+  font-family: var(--font-family-base);
+  color: var(--typography-color-primary);
+  font-variation-settings: 'opsz' 14;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+p {
+  margin: 0;
+}
